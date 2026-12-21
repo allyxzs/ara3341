@@ -1,0 +1,33 @@
+{
+ "n": 3341,
+ "name": "Symmetry & Tessellation Pattern Finder",
+ "function": "spots the pattern in tessellations from three values and predicts a later term",
+ "palette": "#e879f9",
+ "layout": "ledger",
+ "port": 33410,
+ "defaults": [
+  4.0,
+  10.0,
+  22.0,
+  12.0
+ ],
+ "result": [
+  400.0,
+  6.0,
+  6.0,
+  9.0
+ ],
+ "inputs": [
+  "First value",
+  "Second value",
+  "Third value",
+  "Predict term number"
+ ],
+ "outputs": [
+  "Predicted term",
+  "First jump",
+  "Jump growth",
+  "Average jump"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><rect x=\"20\" y=\"20\" width=\"36\" height=\"36\" fill=\"#e879f9\"/><rect x=\"62\" y=\"20\" width=\"36\" height=\"36\" fill=\"#e879f9\" opacity=\".55\"/><rect x=\"20\" y=\"62\" width=\"36\" height=\"36\" fill=\"#e879f9\" opacity=\".55\"/><rect x=\"62\" y=\"62\" width=\"36\" height=\"36\" fill=\"#e879f9\"/></svg>"
+}
