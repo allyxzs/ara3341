@@ -1,0 +1,10 @@
+name: ara3341
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Symmetry & Tessellation Pattern Finder — spots the pattern in tessellations from three values and predicts a later term (ARA 3341, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara3341:
+    main: src/main.cr
